@@ -1,0 +1,78 @@
+.hero-sec {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 20px 50px;
+}
+.hero-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+.hero-head {
+  font-size: 40px;
+  font-weight: 600;
+}
+.enroll-btn {
+  padding: 10px 20px;
+  background-color: var(--main-text-color);
+  color: var(--main-bg-color);
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+.border {
+  border-top: 2px solid var(--main-text-color);
+  max-width: 1024px;
+  margin: 40px auto;
+}
+/* -------------why choose us ----------------- */
+.choose{
+  
+}
+.choose-head {
+  font-size: 35px;
+  font-weight: 600;
+  padding: 10px 0;
+}
+
+.choose-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.choose-list li {
+  font-size: 18px;
+  list-style: none;
+  padding-left: 50px;
+  position: relative;
+}
+.choose-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 10px;
+  font-size: 16px;
+  background: var(--main-text-color);
+  color: var(--main-bg-color);
+  height: 25px;
+  width: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+}
+.choose-btn {
+  display: flex;
+  gap: 10px;
+}
+.choose-btn button {
+  padding: 10px 20px;
+  border: none;
+  background-color: var(--secondary-bg-color);
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+.choose-btn button:hover {
+  background-color: var(--secondary-hover-bg-color);
+}
